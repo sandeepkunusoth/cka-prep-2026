@@ -6,8 +6,6 @@ This repository is intended to help anyone preparing for CKA through practical, 
 
 **My goal:** Understand how Kubernetes works internally, gain confidence in cluster administration, and become comfortable troubleshooting real-world Kubernetes problems.
 
-📌 **Repository:** [cka-prep-2026](https://github.com/sandeepkunusoth/cka-prep-2026)
-
 ---
 
 ## 📚 Table of Contents
